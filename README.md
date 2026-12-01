@@ -2,7 +2,7 @@
 
 *Written by Diyun Zheng, one of the four team members.*
 
-Our four-person team built an eight-legged walker for ME 370 at UIUC in spring 2026. I did most of the mechanical design, CAD, and fabrication. I designed the legs, pickup scoop, and release gate so that one motor drives all three.
+Our four-person team built an eight-legged walker for ME 370 at UIUC in spring 2026. I designed the legs, pickup scoop, and release gate so that one motor drives all three, and worked on the CAD and fabrication.
 
 In the final evaluation, the walker carried its payload across grass, pebbles, and hills. It also cleared the steeper hill and rocky routes. We spent $56.30 of our $60 budget.
 
