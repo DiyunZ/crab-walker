@@ -1,13 +1,17 @@
 # Crab Walker
 
-A single-motor walking robot that picks up a payload, crosses grass, pebbles and hills, and drops it at the target. Built for ME 370 Mechanical Design I at the University of Illinois (Project Dawnstar II), spring 2026, by Team 12: Daniel Cai, Zac Vazquez, Shenbo Xue and Diyun Zheng.
+*Written by Diyun Zheng, one of the four team members.*
+
+Our four-person team built an eight-legged walker for ME 370 at UIUC in spring 2026. I did most of the mechanical design, CAD, and fabrication. I designed the legs, pickup scoop, and release gate so that one motor drives all three.
+
+In the final evaluation, the walker carried its payload across grass, pebbles, and hills. It also cleared the steeper hill and rocky routes. We spent $56.30 of our $60 budget.
 
 <p>
-<img src="media/cad-animation.gif" width="66%" alt="CAD animation of the Crab Walker walking">
-<img src="media/walking-floor.gif" width="32%" alt="The built walker walking on the floor">
+<img src="media/test-grass-hill.jpg" width="49%" alt="Walker on the grass and hill section">
+<img src="media/cad-animation.gif" width="49%" alt="CAD animation of the Crab Walker walking">
 </p>
 
-## The brief
+## Course requirements and terrain tests
 
 - One motor and one degree of freedom for everything: walking, grabbing and releasing.
 - Fit inside 18 x 18 x 30 cm in one configuration.
@@ -17,12 +21,12 @@ A single-motor walking robot that picks up a payload, crosses grass, pebbles and
 We chose the grass, pebbles and hills route. In the final evaluation the walker completed the mission and also cleared the steeper hill and rocky routes.
 
 <p>
-<img src="media/test-grass-hill.jpg" width="49%" alt="Walker on the grass and hill section">
 <img src="media/test-pebbles.jpg" width="49%" alt="Walker on pebbles">
+<img src="media/test-gravel.jpg" width="49%" alt="Walker on gravel">
 </p>
 <p>
-<img src="media/test-gravel.jpg" width="49%" alt="Walker on gravel">
 <img src="media/test-woodchips.jpg" width="49%" alt="Walker on wood chips">
+<img src="media/walking-floor.gif" width="49%" alt="The built walker walking on the floor">
 </p>
 
 ## Design
@@ -32,11 +36,11 @@ We chose the grass, pebbles and hills route. In the final evaluation the walker 
 The Klann linkage turns the motor's rotation into a walking step with no control electronics. Compared with the alternatives we looked at, it lifts the foot higher for obstacles, keeps the foot on the ground longer for traction, and does not lift the whole body every step, which keeps motor torque low.
 
 <p>
-<img src="media/klann-linkage-dimensions.png" width="49%" alt="Klann linkage link dimensions in millimetres">
+<img src="media/klann-linkage-dimensions.png" width="49%" alt="Klann linkage link dimensions in millimeters">
 <img src="media/klann-linkage-animation.gif" width="49%" alt="Animation of one Klann linkage cycle">
 </p>
 
-Each side carries four leg sets arranged with a 180 degree phase offset, so at least four feet touch the ground at all times. That is what keeps the payload level on loose or uneven terrain.
+Each side carries four leg sets with a 180-degree phase offset, so at least four feet stay on the ground during the walking cycle.
 
 <p>
 <img src="media/phase-offset-diagram.png" width="49%" alt="Two leg layers with a 180 degree phase offset">
@@ -45,7 +49,7 @@ Each side carries four leg sets arranged with a 180 degree phase offset, so at l
 
 ### Drive train
 
-A single input gear drives every leg crank through D-shafts, with a 2:1 reduction for the legs. A dynamic force analysis of the linkage located the peak-torque crank angles and toggle positions, which set the gear ratio and confirmed the motor's power margin.
+A single input gear drives every leg crank through D-shafts, with a 2:1 reduction for the legs. I used a dynamic force analysis of the linkage to choose the 2:1 gear reduction. The analysis also located the peak-torque crank angles and toggle positions and checked the motor's power margin.
 
 <p>
 <img src="media/drive-gear-layout.png" width="49%" alt="Drive gear layout">
@@ -98,4 +102,4 @@ The frame, linkage layers and gears are laser-cut 1/8 inch acrylic; the feet, th
 
 ## Credits
 
-Team 12, ME 370 spring 2026: Daniel Cai, Zac Vazquez, Shenbo Xue, Diyun Zheng. Course staff provided the modular power unit; everything else was designed and built by the team. Parts and manufacturing through the Jackson Innovation Studio at UIUC.
+Team 12, ME 370 Mechanical Design I (course project: Project Dawnstar II), spring 2026: Daniel Cai, Zac Vazquez, Shenbo Xue, and Diyun Zheng. Course staff provided the modular power unit; everything else was designed and built by the team. Parts and manufacturing through the Jackson Innovation Studio at UIUC.
